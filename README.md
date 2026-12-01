@@ -42,20 +42,6 @@ corner holes, then draw the central R16 circle and the R21/R32 circles for the c
 Connect the lugs with lines and arcs, applying Tangent constraints for smooth joins. Use
 Circular Pattern with six instances for the centre-ring segments, then add the dimensions 60,
 60, 70 and 20 using Sketch Dimension.
-8. When the initial profile is ready, use sketch editing commands to refine it. Mirror
-duplicates the symmetrical side, Trim removes extra circle or line portions, and Fillet
-creates the R40 and R20 transitions between the lugs. These tools help clean up the
-shape.
-9. Use Inspect > Measure to review the finished sketch and confirm its measurements. Check
-the 60, 60, 70 and 20 distances along with the lug and centre-ring radii. Compare the
-measurements with the reference drawing and correct any errors found.
-10. After reviewing the sketch and making any final corrections, click Finish Sketch. This closes
-the sketch workspace and completes the 2D profile. Make sure the sketch is ready before
-proceeding.
-11. To create a drawing sheet, select Design > Drawing > From Design. In the Create
-Drawing dialog, set the ISO standard and millimetres, place the sketch view on the sheet,
-and insert the dimensions. Check the completed drawing to ensure it is clear and correctly
-presented
 
  
  ## SKETCH
